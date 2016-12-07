@@ -4,7 +4,7 @@
 <dl>
   <dt>étape 1:</dt>
 
-  <dd>extraire le ficher compresser</dd>
+  <dd>extraire le fichier compresser</dd>
 
   <dt>étape 2:</dt>
 
