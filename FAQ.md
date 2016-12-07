@@ -1,16 +1,17 @@
 # Comment installer l'application
 
 ***
-1. étape 1:
+<dl>
+  <dt>étape 1:</dt>
 
-extraire le ficher compresser
+  <dd>extraire le ficher compresser</dd>
 
-2. étape 2:
+  <dt>étape 2:</dt>
 
-double cliquer sur le ficher setup.exe
+  <dd>double cliquer sur le ficher setup.exe
 le wizard d'installation ce lancera ...
-continuer les étapes de l'installation
+continuer les étapes de l'installation</dd>
 
-3. étape 3:
-
-double cliquer sur le raccourci de l'application sur votre bureau et commencer votre travail 💯 
+  <dt>étape 3:</dt>
+  <dd>double cliquer sur le raccourci de l'application sur votre bureau et commencer votre travail 💯 </dd>
+</dl>
