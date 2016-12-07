@@ -9,7 +9,7 @@
   <dt>étape 2:</dt>
 
   <dd>double cliquer sur le ficher setup.exe
-le wizard d'installation ce lancera ...
+le wizard d'installation se lancera ...<br>
 continuer les étapes de l'installation</dd>
 
   <dt>étape 3:</dt>
